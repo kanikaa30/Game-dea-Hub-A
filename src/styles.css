@@ -1025,8 +1025,34 @@ select {
     padding: 40px 20px 72px;
   }
 
+  .site-header {
+    padding: 24px;
+    align-items: flex-start;
+  }
+
+  .site-nav {
+    width: 100%;
+  }
+
+  .site-nav__link {
+    flex: 1 1 calc(50% - 12px);
+    justify-content: center;
+  }
+
   .hero {
     padding: 32px;
+  }
+
+  .profile-hero {
+    padding: 32px;
+  }
+
+  .profile-hero__stats {
+    flex-direction: column;
+  }
+
+  .profile-card {
+    padding: 24px;
   }
 
   .idea-form {
