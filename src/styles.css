@@ -1004,6 +1004,20 @@ select {
   .hero__subtitle {
     max-width: 100%;
   }
+
+  .profile-hero {
+    grid-template-columns: 1fr;
+    padding: 40px;
+  }
+
+  .profile-hero__stats {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .profile-layout {
+    grid-template-columns: 1fr;
+  }
 }
 
 @media (max-width: 720px) {
