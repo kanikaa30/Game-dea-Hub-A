@@ -1066,7 +1066,23 @@ select {
     padding: 24px;
   }
 
+  .site-nav__link {
+    flex: 1 1 100%;
+  }
+
   .hero__card {
     width: 100%;
+  }
+
+  .profile-hero {
+    padding: 28px;
+  }
+
+  .profile-card__list-item {
+    padding: 16px;
+  }
+
+  .profile-grid {
+    grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
   }
 }
