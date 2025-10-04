@@ -12,9 +12,6 @@ const countOccurrences = (values: string[]) => {
   }, {});
 };
 
-const sortEntries = (entries: [string, number][]) =>
-  entries.sort(([, countA], [, countB]) => countB - countA || entries.findIndex(([label]) => label === entries[0][0]));
-
 function IdeaStats({ ideas }: IdeaStatsProps) {
   const { totalIdeas, trendingGenres, freshIdeas, popularTags } = useMemo(() => {
     const total = ideas.length;
