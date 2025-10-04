@@ -1,3 +1,5 @@
+import ProgressBar from '../components/ProgressBar';
+
 interface Contribution {
   title: string;
   summary: string;
