@@ -113,6 +113,16 @@ function ProfilePage() {
             <span className="profile-hero__stat-value">4</span>
             <span className="profile-hero__stat-label">Community jams hosted</span>
           </div>
+          <div className="profile-hero__progress">
+            <ProgressBar
+              title="Contributor Milestone Progress"
+              value={contributor.currentMilestone / contributor.nextMilestone}
+              color="blue"
+            />
+            <p className="profile-hero__progress-text">
+              {contributor.currentMilestone} of {contributor.nextMilestone} milestones celebrated this season.
+            </p>
+          </div>
         </div>
       </section>
 
