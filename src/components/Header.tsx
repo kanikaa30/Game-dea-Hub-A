@@ -4,6 +4,10 @@ function Header() {
       <div className="hero__content">
         <p className="hero__eyebrow">Game Idea Hub</p>
         <h1 className="hero__title">Launch bold game concepts with a thriving creative crew.</h1>
+        <p className="hero__statement">
+          Welcome to the Contributor Celebration Hub – where every milestone, big or small, gets the recognition it
+          deserves!
+        </p>
         <p className="hero__subtitle">
           Curate, refine, and share playable visions. Discover emerging genres, collaborate on prototypes, and give your
           imagination a home.
