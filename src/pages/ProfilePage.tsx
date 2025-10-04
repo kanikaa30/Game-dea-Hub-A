@@ -68,6 +68,11 @@ const focusTags = ['Audio storytelling', 'Collaborative prototyping', 'Systems U
 const toolset = ['Unity', 'Fmod', 'Notion', 'Figma', 'Miro'];
 const contactNotes = ['Pacific Time (UTC-8)', 'She/Her', 'Replies within 24 hours'];
 
+const contributor = {
+  currentMilestone: 32,
+  nextMilestone: 40
+};
+
 function ProfilePage() {
   return (
     <div className="profile-page">
