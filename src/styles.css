@@ -151,6 +151,13 @@ select {
   line-height: 1.1;
 }
 
+.hero__statement {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: var(--text-primary);
+  max-width: 92%;
+}
+
 .hero__subtitle {
   font-size: 1.05rem;
   line-height: 1.6;
